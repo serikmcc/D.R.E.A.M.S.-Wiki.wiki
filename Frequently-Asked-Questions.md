@@ -5,7 +5,7 @@ These are the most frequent questions we have had about the platform during conc
 ####  
 
 - **What is my D.R.E.A.M.S. Score?**  
-Your **D.R.E.A.M.S. Score** is a breakdown of your overall financial standing, split down into 6 categories: Debt, Retirement, Emergency Funds, Assets, Money Management, and Security. These categories return scores on a scale of 100 (being the best) pertaining to their specific category, and by using your Dashboard on a regular basis, _( staying on top of your financial goals, budgets, investments, and assets )_ your scores will grow simultaneously with your financial strength.  
+_Your **D.R.E.A.M.S. Score** is a breakdown of your overall financial standing, split down into 6 categories: Debt, Retirement, Emergency Funds, Assets, Money Management, and Security. These categories return scores on a scale of 100 (being the best) pertaining to their specific category, and by using your Dashboard on a regular basis, ( staying on top of your financial goals, budgets, investments, and assets ) your scores will grow simultaneously with your financial strength._  
 
 - **What is the FinStrong Score?**  
 _Your **FinStrong** score is an overall number representing the strength of ALL 6 categories within your Dashboard that directly correlates to your connected financial institution. **This is NOT your D.R.E.A.M.S. Score!** The higher you category scores are, the higher your FinStrong score will be. The better management of your accounts and assets, the higher your FinStrong score will be; to get a complete read-out of your FinStrong score, visit the [Assets Report](https://app.dreamsscore.com/assets-report) page, and visit the FinStrong widget._  
