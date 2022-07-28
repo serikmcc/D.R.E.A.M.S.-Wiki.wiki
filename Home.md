@@ -10,8 +10,8 @@ _Firstly, we want to thank you for being a valuable member of the D.R.E.A.M.S. f
 This location is our User / Community Hub and is where you will find answers to common questions, be able to open an Issue Ticket to get situations handled and problems solved, as well as provide feedback for the team on your experience within your platform. By using the links below, you can easily navigate within the Wiki to the pages that best suit your needs in that moment, as well as take a peek at other existing tickets and topics that have arisen within the D.R.E.A.M.S Network.  
 
 ### Wiki Links  
-1. [F.A.Q.]()
-2. [Issue Tickets](frequently-asked-questions)
+1. [F.A.Q.](frequently-asked-questions)
+2. [Issue Tickets]()
 3. [Link C]()
 ####  
 
