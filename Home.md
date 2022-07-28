@@ -9,12 +9,15 @@ _Firstly, we want to thank you for being a valuable member of the D.R.E.A.M.S. f
 
 This location is our User / Community Hub and is where you will find answers to common questions, be able to open an Issue Ticket to get situations handled and problems solved, as well as provide feedback for the team on your experience within your platform. By using the links below, you can easily navigate within the Wiki to the pages that best suit your needs in that moment, as well as take a peek at other existing tickets and topics that have arisen within the D.R.E.A.M.S Network.  
 
-### Links  
-1. Link A
-2. Link B
-3. Link C
-  
-We again want to thank you for your membership and time, and welcome you to the D.R.E.A.M.S. family!
-***
+### Wiki Links  
+1. [F.A.Q.]()
+2. [Issue Tickets]()
+3. [Link C]()
+####  
 
-***
+Should the community hub not have the answer you are looking for, or you have a more sensitive issue you would like to speak to the D.R.E.A.M.S. Team about, please do not hesitate to send us an email with your concerns and we will get it handled with care and efficiency!  
+
+#### Emails
+- [Email]()
+
+
