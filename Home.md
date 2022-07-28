@@ -1,6 +1,7 @@
-# Welcome to the D.R.E.A.M.S. Wiki!
+<p align="center">[[https://github.com/serikmcc-dev/D.R.E.A.M.S.-Wiki/blob/main/wiki-images/ds_logo_tr.png]]</p>  
 
-[[https://github.com/serikmcc-dev/D.R.E.A.M.S.-Wiki/blob/main/wiki-images/ds_logo_tr.png]]  
+
+<h1 align="center">Welcome to the D.R.E.A.M.S. Wiki!</h1>  
 
 ### _Hey There!_  
 _Firstly, we want to thank you for being a valuable member of the D.R.E.A.M.S. family and are very happy to have you here. As we have just launched the D.R.E.A.M.S. platform and features and are in our BETA still, there may be some bugs and issues that arise with the UI/UX of your dashboard; we ask that you please, "Pardon our Dust" as we finalize the first version of the platform and get it into the shape and flow that best suits the users of the D.R.E.A.M.S. platform._  
@@ -14,3 +15,6 @@ This location is our User / Community Hub and is where you will find answers to 
 3. Link C
   
 We again want to thank you for your membership and time, and welcome you to the D.R.E.A.M.S. family!
+***
+
+***
