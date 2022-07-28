@@ -11,7 +11,7 @@ This location is our User / Community Hub and is where you will find answers to 
 
 ### Wiki Links  
 1. [F.A.Q.]()
-2. [Issue Tickets]()
+2. [Issue Tickets](./frequently-asked-questions)
 3. [Link C]()
 ####  
 
