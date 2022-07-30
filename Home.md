@@ -21,7 +21,8 @@ _The Roadmap will display all of the upcoming changes, fixes, additions, and gen
 
 Should the community hub not have the answer you are looking for, or you have a more sensitive issue you would like to speak to the D.R.E.A.M.S. Team about, please do not hesitate to send us an email with your concerns and we will get it handled with care and efficiency!  
 
-### D.R.E.A.M.S. Emails
-- [Email]()
+### D.R.E.A.M.S. Score Email List
+- **Information / Inquiries:** info@dreamsscore.com
+- **Support Team:** support@dreamsscore.com
 
 
