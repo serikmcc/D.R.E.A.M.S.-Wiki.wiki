@@ -15,8 +15,8 @@ This location is our User / Community Hub and is where you will find answers to 
 _This is where you can find answers to the most commonly asked questions that we have here within the D.R.E.A.M.S. Network that have been compiled for an easy-to-use reference so you can get back to managing your finances in one of the most streamlined approaches out there._
 2. [Issue Tickets](../issues) :  
 _This is where you can open up a "forum" revolving around a specific issue you are experiencing within your platform. Be sure to look around if there are already existing tickets as you may find that someone was also struggling with this as well, and received assistance that could rectify your current problem._
-3. [Link C]() :  
-_This for now... is just a link._  
+3. [Roadmap]() :  
+_The Roadmap will display all of the upcoming changes, fixes, additions, and general touch-ups of the platform and website and where you can keep an eye on any number of the requests or issues that we are currently working on, or have already solved. Most of the **Suggestions** on the [Issue Tracker](issues) will be available for viewing and reference here as well as they are a pivotal part of increasing the usability and flow of the platform._  
 ####  
 
 Should the community hub not have the answer you are looking for, or you have a more sensitive issue you would like to speak to the D.R.E.A.M.S. Team about, please do not hesitate to send us an email with your concerns and we will get it handled with care and efficiency!  
